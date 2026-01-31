@@ -1,0 +1,28 @@
+{
+  "exclude": ["node_modules"],
+  "include": ["src/**/*"],
+  "compilerOptions": {
+    /* File Layout */
+    "rootDir": "src",
+    "outDir": "dist",
+
+    /* Environment */
+    "target": "ES2019",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "types": ["node"],
+
+    /* Output */
+    "sourceMap": true,
+
+    /* Type Checking */
+    "strict": true,
+
+    /* Interop */
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Performance */
+    "skipLibCheck": true
+  }
+}
